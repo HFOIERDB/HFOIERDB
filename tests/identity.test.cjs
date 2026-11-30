@@ -27,9 +27,10 @@ test('明确不同人阻止合并，约束随身份合并传递', () => {
   assert.equal(identity.candidates(project(events)).length,0);
   assert.throws(()=>project([...events,event('3','merge',{from:'s2',to:'s3'})]),/确认不同/);
 });
-test('选中部分成绩拆分，新身份不继承账号与成就', () => {
-  const view = project([event('1','move',{from:'s1',to:'s-new',record_ids:['r2'],new_student:{id:'s-new',name:'张三'}})]);
-  assert.equal(view.rows[0].student_id,'s1'); assert.equal(view.rows[1].student_id,'s-new'); assert.equal(view.byId['s-new'].display_school,'乙中学');
+test('选中部分成绩拆分，新身份保留指定学校且不继承账号与成就', () => {
+  const view = project([event('1','move',{from:'s1',to:'s-new',record_ids:['r2'],new_student:{id:'s-new',name:'张三',middle_school:'乙中学'}})]);
+  assert.equal(view.rows[0].student_id,'s1'); assert.equal(view.rows[1].student_id,'s-new');
+  assert.equal(view.byId['s-new'].middle_school,'乙中学');
   const meta=identity.metadata(view,[{id:'s1',luogu:'123'}],{s1:['成就']});
   assert.equal(meta.profiles[0].id,'s1'); assert.equal(meta.achievements['s-new'],undefined);
 });

@@ -72,7 +72,15 @@
           requireValue(typeof person.id === 'string' && /^s-[a-zA-Z0-9-]+$/.test(person.id) && !people.has(person.id) && !aliases.has(person.id), '新学生 ID 无效或已存在');
           requireValue(typeof person.name === 'string' && person.name.trim(), '新学生姓名不能为空');
           requireValue(event.to === person.id, '新学生 ID 与目标不一致');
-          people.set(person.id, { id: person.id, name: person.name.trim(), primary_school: '', middle_school: '', high_school: '', member_ids: [person.id] });
+          for (const field of schoolFields) requireValue(person[field] == null || typeof person[field] === 'string', '新学生学校字段无效');
+          people.set(person.id, {
+            id: person.id,
+            name: person.name.trim(),
+            primary_school: (person.primary_school || '').trim(),
+            middle_school: (person.middle_school || '').trim(),
+            high_school: (person.high_school || '').trim(),
+            member_ids: [person.id]
+          });
         }
         requireValue(event.from !== event.to && people.has(event.to), '目标学生无效');
         for (const id of event.record_ids) {
