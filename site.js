@@ -1024,17 +1024,10 @@ function renderContestDetail(rows, teamRows, studentsById) {
     var schoolList = Object.keys(schoolsByName).map(function(s) { return schoolsByName[s]; });
 
     schoolList.sort(function(a, b) {
-      if (isCspContest) {
-        if (b.individualFirst !== a.individualFirst) return b.individualFirst - a.individualFirst;
-        if (b.individualSecond !== a.individualSecond) return b.individualSecond - a.individualSecond;
-        if (b.individualThird !== a.individualThird) return b.individualThird - a.individualThird;
-        return a.school.localeCompare(b.school, "zh-CN");
-      }
-      var posDiff = (a.pos || 999) - (b.pos || 999);
-      if (posDiff) return posDiff;
-      var aTotal = a.individualFirst + a.individualSecond + a.individualThird;
-      var bTotal = b.individualFirst + b.individualSecond + b.individualThird;
-      return bTotal - aTotal || a.school.localeCompare(b.school, "zh-CN");
+      return b.individualFirst - a.individualFirst ||
+        b.individualSecond - a.individualSecond ||
+        b.individualThird - a.individualThird ||
+        a.school.localeCompare(b.school, "zh-CN");
     });
 
     var keyword = normalize(searchInput && searchInput.value);
