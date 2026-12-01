@@ -862,9 +862,6 @@ function renderContestDetail(rows, teamRows, studentsById) {
   if (!showSchoolAwards && schoolTabBtn) { schoolTabBtn.style.display = "none"; if (schoolPanel) schoolPanel.style.display = "none"; }
   if (schoolPanel) {
     var schoolHeaders = schoolPanel.querySelectorAll("thead th");
-    for (var headerIndex = 2; headerIndex <= 4; headerIndex++) {
-      if (schoolHeaders[headerIndex]) schoolHeaders[headerIndex].style.display = isCspContest ? "none" : "";
-    }
     if (isCspContest && schoolHeaders.length >= 8) {
       schoolHeaders[5].textContent = "一级人数";
       schoolHeaders[6].textContent = "二级人数";
@@ -973,6 +970,16 @@ function renderContestDetail(rows, teamRows, studentsById) {
       });
     }
 
+    var showTeamAwards = !isCspContest && filteredTeams.some(function(tr) {
+      return Number(tr.teamFirst) > 0 || Number(tr.teamSecond) > 0 || Number(tr.teamThird) > 0;
+    });
+    if (schoolPanel) {
+      var teamHeaders = schoolPanel.querySelectorAll("thead th");
+      for (var column = 2; column <= 4; column++) {
+        if (teamHeaders[column]) teamHeaders[column].style.display = showTeamAwards ? "" : "none";
+      }
+    }
+
     // Count distinct individual winners by school and award level.
     var individualBySchool = {};
     list.forEach(function(row) {
@@ -1041,14 +1048,14 @@ function renderContestDetail(rows, teamRows, studentsById) {
     }) : schoolList;
 
     if (visibleSchools.length === 0) {
-      renderEmpty(schoolTbody, isCspContest ? 5 : 8, "暂无学校数据");
+      renderEmpty(schoolTbody, showTeamAwards ? 8 : 5, "暂无学校数据");
       schoolSummary.textContent = keyword ? "未找到匹配的学生或学校" : "共 0 所学校";
       return;
     }
 
     schoolTbody.innerHTML = visibleSchools.map(function(s, idx) {
       var schoolLink = '<a class="table-link" href="./hfoi-school-detail?school=' + encodeURIComponent(s.school) + '">' + escapeHtml(s.school) + '</a>';
-      if (isCspContest) {
+      if (!showTeamAwards) {
         return '<tr><td>' + (idx + 1) + '</td><td>' + schoolLink + '</td><td>' + s.individualFirst + '</td><td>' + s.individualSecond + '</td><td>' + s.individualThird + '</td></tr>';
       }
       return '<tr><td>' + (idx + 1) + '</td><td>' + schoolLink + '</td><td>' + s.teamFirst + '</td><td>' + s.teamSecond + '</td><td>' + s.teamThird + '</td><td>' + s.individualFirst + '</td><td>' + s.individualSecond + '</td><td>' + s.individualThird + '</td></tr>';
