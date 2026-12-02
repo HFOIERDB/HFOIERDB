@@ -1523,6 +1523,14 @@
       "to": "s2795",
       "reason": "用户确认合肥市师范附属小学一小与合肥市第四十六中学的高珺晨为同一人，保留 s2795。",
       "at": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "merge-20261202-sunyanze",
+      "type": "merge",
+      "from": "s3498",
+      "to": "s68",
+      "reason": "User confirmed that the two records refer to the same student.",
+      "at": "2026-12-02T00:00:00.000Z"
     }
   ]
 }
