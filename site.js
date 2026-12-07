@@ -892,6 +892,23 @@ function renderContestDetail(rows, teamRows, studentsById) {
     return Number(a.rank || 99999) - Number(b.rank || 99999);
   });
 
+  var scoreHeader = document.getElementById("contestScoreHeader");
+  var showContestScores = !!scoreHeader && list.some(function(row) {
+    return Number.isFinite(row.contest_score);
+  });
+  var scoreRanks = new Map();
+  if (showContestScores) {
+    scoreHeader.hidden = false;
+    list.sort(function(a, b) {
+      return (b.contest_score ?? -Infinity) - (a.contest_score ?? -Infinity);
+    });
+    list.forEach(function(row, index) {
+      if (Number.isFinite(row.contest_score) && !scoreRanks.has(row.contest_score)) {
+        scoreRanks.set(row.contest_score, index + 1);
+      }
+    });
+  }
+
   // ===== Render Players Tab =====
   // Pre-compute max rating for each student from ALL records (跨校合并)
   var maxRatingForSid = {};
@@ -914,7 +931,7 @@ function renderContestDetail(rows, teamRows, studentsById) {
       return normalize(row.name).indexOf(keyword) !== -1 || normalize(row.school).indexOf(keyword) !== -1;
     }) : list;
     if (!visibleList.length) {
-      renderEmpty(tbody, 5, "暂无排名记录");
+      renderEmpty(tbody, showContestScores ? 6 : 5, "暂无排名记录");
       summary.textContent = keyword ? "未找到匹配的学生或学校" : "共 0 条记录";
       return;
     }
@@ -948,7 +965,9 @@ function renderContestDetail(rows, teamRows, studentsById) {
   tbody.innerHTML = visibleList.map(function(row) {
       var rl2 = maxRatingForSid[String(row.student_id || "")] || 0;
       var rlCls = rl2 >= 4 ? " rl-" + rl2 : " rl-default";
-      return '<tr><td>' + escapeHtml(row.rank) + '</td><td>' + '<a class="table-link' + rlCls + '" href="./hfoi-player-detail?sid=' + encodeURIComponent(row.student_id || "") + '">' + escapeHtml(row.name) + '</a></td><td>' + '<a class="table-link" href="./hfoi-school-detail?school=' + encodeURIComponent(row.school) + '">' + escapeHtml(row.school) + '</a></td><td>' + escapeHtml(row.award) + '</td><td>' + escapeHtml(row.year) + '</td></tr>';
+      var rank = showContestScores ? (scoreRanks.get(row.contest_score) ?? "—") : row.rank;
+      var scoreCell = showContestScores ? '<td>' + escapeHtml(row.contest_score ?? "—") + '</td>' : '';
+      return '<tr><td>' + escapeHtml(rank) + '</td><td>' + '<a class="table-link' + rlCls + '" href="./hfoi-player-detail?sid=' + encodeURIComponent(row.student_id || "") + '">' + escapeHtml(row.name) + '</a></td><td>' + '<a class="table-link" href="./hfoi-school-detail?school=' + encodeURIComponent(row.school) + '">' + escapeHtml(row.school) + '</a></td>' + scoreCell + '<td>' + escapeHtml(row.award) + '</td><td>' + escapeHtml(row.year) + '</td></tr>';
     }).join("");
     summary.textContent = keyword ? "找到 " + visibleList.length + " 条，共 " + list.length + " 条记录" : "共 " + list.length + " 条记录";
   }
