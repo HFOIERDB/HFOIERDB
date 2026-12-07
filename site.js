@@ -896,16 +896,11 @@ function renderContestDetail(rows, teamRows, studentsById) {
   var showContestScores = !!scoreHeader && list.some(function(row) {
     return Number.isFinite(row.contest_score);
   });
-  var scoreRanks = new Map();
+  var scoreRanks = buildContestScoreRanks(list);
   if (showContestScores) {
     scoreHeader.hidden = false;
     list.sort(function(a, b) {
       return (b.contest_score ?? -Infinity) - (a.contest_score ?? -Infinity);
-    });
-    list.forEach(function(row, index) {
-      if (Number.isFinite(row.contest_score) && !scoreRanks.has(row.contest_score)) {
-        scoreRanks.set(row.contest_score, index + 1);
-      }
     });
   }
 
@@ -965,7 +960,7 @@ function renderContestDetail(rows, teamRows, studentsById) {
   tbody.innerHTML = visibleList.map(function(row) {
       var rl2 = maxRatingForSid[String(row.student_id || "")] || 0;
       var rlCls = rl2 >= 4 ? " rl-" + rl2 : " rl-default";
-      var rank = showContestScores ? (scoreRanks.get(row.contest_score) ?? "—") : row.rank;
+      var rank = showContestScores ? (scoreRanks.get(row) ?? "—") : row.rank;
       var scoreCell = showContestScores ? '<td>' + escapeHtml(row.contest_score ?? "—") + '</td>' : '';
       return '<tr><td>' + escapeHtml(rank) + '</td><td>' + '<a class="table-link' + rlCls + '" href="./hfoi-player-detail?sid=' + encodeURIComponent(row.student_id || "") + '">' + escapeHtml(row.name) + '</a></td><td>' + '<a class="table-link" href="./hfoi-school-detail?school=' + encodeURIComponent(row.school) + '">' + escapeHtml(row.school) + '</a></td>' + scoreCell + '<td>' + escapeHtml(row.award) + '</td><td>' + escapeHtml(row.year) + '</td></tr>';
     }).join("");
@@ -1117,7 +1112,28 @@ function renderContestDetail(rows, teamRows, studentsById) {
   switchTab("players");
 }
 // ===== Player Detail =====
+function buildContestScoreRanks(rows) {
+  var groups = new Map();
+  var ranks = new Map();
+  rows.forEach(function(row) {
+    if (!Number.isFinite(row.contest_score)) return;
+    var contest = contestNameOf(row);
+    if (!groups.has(contest)) groups.set(contest, []);
+    groups.get(contest).push(row);
+  });
+  groups.forEach(function(group) {
+    group.sort(function(a, b) { return b.contest_score - a.contest_score; });
+    var rank = 0;
+    group.forEach(function(row, index) {
+      if (index === 0 || row.contest_score !== group[index - 1].contest_score) rank = index + 1;
+      ranks.set(row, rank);
+    });
+  });
+  return ranks;
+}
+
 function renderPlayerDetail(rows, profiles, studentsById, identityAliases) {
+  var scoreRanks = buildContestScoreRanks(rows);
   var title = document.getElementById("playerDetailTitle");
   var summary = document.getElementById("playerDetailSummary");
   var tbody = document.getElementById("playerDetailBody");
@@ -1218,7 +1234,7 @@ function renderPlayerDetail(rows, profiles, studentsById, identityAliases) {
         sc = Math.round(100 * (2 - Math.sqrt(rk / tp)) * w);
       }
     }
-    return '<tr><td>' + contestLink + '</td><td><a class="table-link" href="./hfoi-school-detail?school=' + encodeURIComponent(row.school) + '">' + escapeHtml(row.school) + '</a></td><td>' + escapeHtml(row.award) + '</td><td>' + escapeHtml(row.rank) + '</td><td>+' + sc + '</td></tr>';
+    return '<tr><td>' + contestLink + '</td><td><a class="table-link" href="./hfoi-school-detail?school=' + encodeURIComponent(row.school) + '">' + escapeHtml(row.school) + '</a></td><td>' + escapeHtml(row.award) + '</td><td>' + escapeHtml(scoreRanks.get(row) ?? row.rank) + '</td><td>+' + sc + '</td></tr>';
   }).join("");
   summary.textContent = "共 " + list.length + " 条记录";
 }
