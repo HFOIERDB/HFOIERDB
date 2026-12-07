@@ -897,8 +897,8 @@ function renderContestDetail(rows, teamRows, studentsById) {
     return Number.isFinite(row.contest_score);
   });
   var scoreRanks = buildContestScoreRanks(list);
-  if (showContestScores) {
-    scoreHeader.hidden = false;
+  if (showContestScores) scoreHeader.hidden = false;
+  if (scoreRanks.size) {
     list.sort(function(a, b) {
       return (b.contest_score ?? -Infinity) - (a.contest_score ?? -Infinity);
     });
@@ -960,11 +960,12 @@ function renderContestDetail(rows, teamRows, studentsById) {
   tbody.innerHTML = visibleList.map(function(row) {
       var rl2 = maxRatingForSid[String(row.student_id || "")] || 0;
       var rlCls = rl2 >= 4 ? " rl-" + rl2 : " rl-default";
-      var rank = showContestScores ? (scoreRanks.get(row) ?? "—") : row.rank;
+      var rank = scoreRanks.get(row) ?? row.rank;
       var scoreCell = showContestScores ? '<td>' + escapeHtml(row.contest_score ?? "—") + '</td>' : '';
       return '<tr><td>' + escapeHtml(rank) + '</td><td>' + '<a class="table-link' + rlCls + '" href="./hfoi-player-detail?sid=' + encodeURIComponent(row.student_id || "") + '">' + escapeHtml(row.name) + '</a></td><td>' + '<a class="table-link" href="./hfoi-school-detail?school=' + encodeURIComponent(row.school) + '">' + escapeHtml(row.school) + '</a></td>' + scoreCell + '<td>' + escapeHtml(row.award) + '</td><td>' + escapeHtml(row.year) + '</td></tr>';
     }).join("");
     summary.textContent = keyword ? "找到 " + visibleList.length + " 条，共 " + list.length + " 条记录" : "共 " + list.length + " 条记录";
+    if (showContestScores && !scoreRanks.size) summary.textContent += " · 分数存档不完整，显示原名次";
   }
 
   // ===== Render Schools Tab =====
@@ -1116,12 +1117,12 @@ function buildContestScoreRanks(rows) {
   var groups = new Map();
   var ranks = new Map();
   rows.forEach(function(row) {
-    if (!Number.isFinite(row.contest_score)) return;
     var contest = contestNameOf(row);
     if (!groups.has(contest)) groups.set(contest, []);
     groups.get(contest).push(row);
   });
   groups.forEach(function(group) {
+    if (!group.every(function(row) { return Number.isFinite(row.contest_score); })) return;
     group.sort(function(a, b) { return b.contest_score - a.contest_score; });
     var rank = 0;
     group.forEach(function(row, index) {
