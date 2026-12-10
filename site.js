@@ -898,7 +898,7 @@ function renderContestDetail(rows, teamRows, studentsById) {
   });
   var scoreRanks = buildContestScoreRanks(list);
   if (showContestScores) scoreHeader.hidden = false;
-  if (scoreRanks.size) {
+  if (showContestScores && list.every(function(row) { return Number.isFinite(row.contest_score); })) {
     list.sort(function(a, b) {
       return (b.contest_score ?? -Infinity) - (a.contest_score ?? -Infinity);
     });
@@ -965,7 +965,9 @@ function renderContestDetail(rows, teamRows, studentsById) {
       return '<tr><td>' + escapeHtml(rank) + '</td><td>' + '<a class="table-link' + rlCls + '" href="./hfoi-player-detail?sid=' + encodeURIComponent(row.student_id || "") + '">' + escapeHtml(row.name) + '</a></td><td>' + '<a class="table-link" href="./hfoi-school-detail?school=' + encodeURIComponent(row.school) + '">' + escapeHtml(row.school) + '</a></td>' + scoreCell + '<td>' + escapeHtml(row.award) + '</td><td>' + escapeHtml(row.year) + '</td></tr>';
     }).join("");
     summary.textContent = keyword ? "找到 " + visibleList.length + " 条，共 " + list.length + " 条记录" : "共 " + list.length + " 条记录";
-    if (showContestScores && !scoreRanks.size) summary.textContent += " · 分数存档不完整，显示原名次";
+    if (showContestScores && list.some(function(row) { return !Number.isFinite(row.contest_score); })) {
+      summary.textContent += " · 分数存档不完整，已知同分者并列，缺分者保留原名次";
+    }
   }
 
   // ===== Render Schools Tab =====
@@ -1122,7 +1124,18 @@ function buildContestScoreRanks(rows) {
     groups.get(contest).push(row);
   });
   groups.forEach(function(group) {
-    if (!group.every(function(row) { return Number.isFinite(row.contest_score); })) return;
+    if (!group.every(function(row) { return Number.isFinite(row.contest_score); })) {
+      var firstRankForScore = new Map();
+      group.forEach(function(row) {
+        if (!Number.isFinite(row.contest_score) || !(Number(row.rank) > 0)) return;
+        var firstRank = firstRankForScore.get(row.contest_score) ?? Infinity;
+        firstRankForScore.set(row.contest_score, Math.min(firstRank, Number(row.rank)));
+      });
+      group.forEach(function(row) {
+        if (firstRankForScore.has(row.contest_score)) ranks.set(row, firstRankForScore.get(row.contest_score));
+      });
+      return;
+    }
     group.sort(function(a, b) { return b.contest_score - a.contest_score; });
     var rank = 0;
     group.forEach(function(row, index) {
