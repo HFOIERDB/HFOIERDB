@@ -356,7 +356,7 @@ function buildSchoolStats(rows, teamRows) {
     "合肥市第六中学", "合肥市第八中学", "合肥一六八中学"
   ];
   // 预先 seed 高中条目
-  highWhiteList.forEach(function(s) {
+  highWhiteList.concat(["中国科学技术大学附属中学"]).forEach(function(s) {
     map.set(s + "__high", { school: s, level: "high", teamFirst: 0, teamSecond: 0, teamThird: 0, first: 0, second: 0, third: 0, total: 0 });
   });
 
@@ -694,7 +694,8 @@ function renderSchools(rows, teamRows) {
     "合肥一六八中学",
     "合肥市第八中学",
     "合肥市第六中学",
-    "合肥市第四中学"
+    "合肥市第四中学",
+    "中国科学技术大学附属中学"
   ];
   var highOrderMap = {};
   HIGH_SCHOOL_ORDER.forEach(function(s, i) { highOrderMap[s] = i; });
