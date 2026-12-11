@@ -323,9 +323,10 @@ function buildContestStats(rows) {
 
 function getSchoolLevel(school) {
   var s = normalize(school);
-  // 高中白名单:合肥一中、六中、八中、一六八中
+  // 高中白名单
   var highSchools = [
     "合肥市第一中学",
+    "合肥市第四中学",
     "合肥市第六中学",
     "合肥市第八中学",
     "合肥一六八中学"
@@ -351,6 +352,7 @@ function buildSchoolStats(rows, teamRows) {
   // 高中白名单(强制归 high,即该校学生在 results.json 里只有 CCF 比赛也能出现在高中 tab)
   var highWhiteList = [
     "合肥市第一中学",
+    "合肥市第四中学",
     "合肥市第六中学", "合肥市第八中学", "合肥一六八中学"
   ];
   // 预先 seed 高中条目
@@ -686,12 +688,13 @@ function renderSchools(rows, teamRows) {
   var tabGroup = document.getElementById("schoolTabGroupPage");
   if (!input || !summary || !tbody) return;
 
-  // 高中固定排序:合肥一中 → 一六八中 → 八中 → 六中
+  // 高中列表固定排序
   var HIGH_SCHOOL_ORDER = [
     "合肥市第一中学",
     "合肥一六八中学",
     "合肥市第八中学",
-    "合肥市第六中学"
+    "合肥市第六中学",
+    "合肥市第四中学"
   ];
   var highOrderMap = {};
   HIGH_SCHOOL_ORDER.forEach(function(s, i) { highOrderMap[s] = i; });
