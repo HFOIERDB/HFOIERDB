@@ -37187,7 +37187,8 @@
     "rank": 1,
     "award": "一等奖",
     "student_id": "s2930",
-    "name": "黄乐逸"
+    "name": "黄乐逸",
+    "contest_score": 275
   },
   {
     "id": "r3719",
@@ -37197,7 +37198,8 @@
     "rank": 2,
     "award": "一等奖",
     "student_id": "s2985",
-    "name": "程竹"
+    "name": "程竹",
+    "contest_score": 206
   },
   {
     "id": "r3720",
@@ -37207,7 +37209,8 @@
     "rank": 3,
     "award": "一等奖",
     "student_id": "s3004",
-    "name": "司想"
+    "name": "司想",
+    "contest_score": 201
   },
   {
     "id": "r3721",
@@ -37217,7 +37220,8 @@
     "rank": 4,
     "award": "一等奖",
     "student_id": "s2048",
-    "name": "包涵宇"
+    "name": "包涵宇",
+    "contest_score": 193
   },
   {
     "id": "r3722",
@@ -37227,7 +37231,8 @@
     "rank": 5,
     "award": "一等奖",
     "student_id": "s2266",
-    "name": "邹孟桥"
+    "name": "邹孟桥",
+    "contest_score": 172
   },
   {
     "id": "r3723",
@@ -37237,7 +37242,8 @@
     "rank": 6,
     "award": "一等奖",
     "student_id": "s1350",
-    "name": "王璟璇"
+    "name": "王璟璇",
+    "contest_score": 161
   },
   {
     "id": "r3724",
@@ -37247,7 +37253,8 @@
     "rank": 7,
     "award": "一等奖",
     "student_id": "s3132",
-    "name": "许文昊"
+    "name": "许文昊",
+    "contest_score": 157
   },
   {
     "id": "r3725",
@@ -37257,7 +37264,8 @@
     "rank": 8,
     "award": "一等奖",
     "student_id": "s944",
-    "name": "廖一帆"
+    "name": "廖一帆",
+    "contest_score": 153
   },
   {
     "id": "r3726",
@@ -37267,7 +37275,8 @@
     "rank": 9,
     "award": "一等奖",
     "student_id": "s942",
-    "name": "黄子阳"
+    "name": "黄子阳",
+    "contest_score": 152
   },
   {
     "id": "r3727",
@@ -37277,7 +37286,8 @@
     "rank": 10,
     "award": "一等奖",
     "student_id": "s1731",
-    "name": "刘皓宇"
+    "name": "刘皓宇",
+    "contest_score": 152
   },
   {
     "id": "r3728",
@@ -37287,7 +37297,8 @@
     "rank": 11,
     "award": "一等奖",
     "student_id": "s2267",
-    "name": "牧元科"
+    "name": "牧元科",
+    "contest_score": 147
   },
   {
     "id": "r3729",
@@ -37297,7 +37308,8 @@
     "rank": 12,
     "award": "一等奖",
     "student_id": "s2149",
-    "name": "陈振轩"
+    "name": "陈振轩",
+    "contest_score": 147
   },
   {
     "id": "r3730",
@@ -37307,7 +37319,8 @@
     "rank": 13,
     "award": "一等奖",
     "student_id": "s2859",
-    "name": "贾玉晓"
+    "name": "贾玉晓",
+    "contest_score": 144
   },
   {
     "id": "r3731",
@@ -37317,7 +37330,8 @@
     "rank": 14,
     "award": "一等奖",
     "student_id": "s1335",
-    "name": "徐冬辉"
+    "name": "徐冬辉",
+    "contest_score": 137
   },
   {
     "id": "r3732",
@@ -37327,7 +37341,8 @@
     "rank": 15,
     "award": "一等奖",
     "student_id": "s2232",
-    "name": "吴庞茂旭"
+    "name": "吴庞茂旭",
+    "contest_score": 135
   },
   {
     "id": "r3733",
@@ -37337,7 +37352,8 @@
     "rank": 16,
     "award": "一等奖",
     "student_id": "s2043",
-    "name": "侯平仄"
+    "name": "侯平仄",
+    "contest_score": 135
   },
   {
     "id": "r3734",
@@ -37347,7 +37363,8 @@
     "rank": 17,
     "award": "一等奖",
     "student_id": "s1334",
-    "name": "杨锦添"
+    "name": "杨锦添",
+    "contest_score": 134
   },
   {
     "id": "r3735",
@@ -37357,7 +37374,8 @@
     "rank": 18,
     "award": "一等奖",
     "student_id": "s3039",
-    "name": "陈俊霖"
+    "name": "陈俊霖",
+    "contest_score": 132
   },
   {
     "id": "r3736",
@@ -37367,7 +37385,8 @@
     "rank": 19,
     "award": "一等奖",
     "student_id": "s1714",
-    "name": "江子周"
+    "name": "江子周",
+    "contest_score": 132
   },
   {
     "id": "r3737",
@@ -37377,7 +37396,8 @@
     "rank": 20,
     "award": "一等奖",
     "student_id": "s1339",
-    "name": "张皓轩"
+    "name": "张皓轩",
+    "contest_score": 132
   },
   {
     "id": "r3738",
@@ -37387,7 +37407,8 @@
     "rank": 21,
     "award": "一等奖",
     "student_id": "s1914",
-    "name": "周霖睿"
+    "name": "周霖睿",
+    "contest_score": 132
   },
   {
     "id": "r3739",
@@ -37397,7 +37418,8 @@
     "rank": 22,
     "award": "一等奖",
     "student_id": "s1678",
-    "name": "胡金梁"
+    "name": "胡金梁",
+    "contest_score": 129
   },
   {
     "id": "r3740",
@@ -37407,7 +37429,8 @@
     "rank": 23,
     "award": "一等奖",
     "student_id": "s1332",
-    "name": "王毅涵"
+    "name": "王毅涵",
+    "contest_score": 129
   },
   {
     "id": "r3741",
@@ -37417,7 +37440,8 @@
     "rank": 24,
     "award": "二等奖",
     "student_id": "s1336",
-    "name": "王继成"
+    "name": "王继成",
+    "contest_score": 128
   },
   {
     "id": "r3742",
@@ -37427,7 +37451,8 @@
     "rank": 25,
     "award": "二等奖",
     "student_id": "s1360",
-    "name": "胡志刚"
+    "name": "胡志刚",
+    "contest_score": 128
   },
   {
     "id": "r3743",
@@ -37437,7 +37462,8 @@
     "rank": 26,
     "award": "二等奖",
     "student_id": "s1343",
-    "name": "吴昌浩"
+    "name": "吴昌浩",
+    "contest_score": 128
   },
   {
     "id": "r3744",
@@ -37447,7 +37473,8 @@
     "rank": 27,
     "award": "二等奖",
     "student_id": "s1329",
-    "name": "吴昊天"
+    "name": "吴昊天",
+    "contest_score": 128
   },
   {
     "id": "r3745",
@@ -37457,7 +37484,8 @@
     "rank": 28,
     "award": "二等奖",
     "student_id": "s939",
-    "name": "李羿航"
+    "name": "李羿航",
+    "contest_score": 127
   },
   {
     "id": "r3746",
@@ -37467,7 +37495,8 @@
     "rank": 29,
     "award": "二等奖",
     "student_id": "s1396",
-    "name": "杜忠熠"
+    "name": "杜忠熠",
+    "contest_score": 124
   },
   {
     "id": "r3747",
@@ -37477,7 +37506,8 @@
     "rank": 30,
     "award": "二等奖",
     "student_id": "s2268",
-    "name": "蔡英博"
+    "name": "蔡英博",
+    "contest_score": 120
   },
   {
     "id": "r3748",
@@ -37487,7 +37517,8 @@
     "rank": 31,
     "award": "二等奖",
     "student_id": "s1699",
-    "name": "张帆"
+    "name": "张帆",
+    "contest_score": 119
   },
   {
     "id": "r3749",
@@ -37497,7 +37528,8 @@
     "rank": 32,
     "award": "二等奖",
     "student_id": "s1686",
-    "name": "康曦"
+    "name": "康曦",
+    "contest_score": 118
   },
   {
     "id": "r3750",
@@ -37507,7 +37539,8 @@
     "rank": 33,
     "award": "二等奖",
     "student_id": "s2269",
-    "name": "温克明"
+    "name": "温克明",
+    "contest_score": 117
   },
   {
     "id": "r3751",
@@ -37517,7 +37550,8 @@
     "rank": 34,
     "award": "二等奖",
     "student_id": "s989",
-    "name": "吴其晗"
+    "name": "吴其晗",
+    "contest_score": 116
   },
   {
     "id": "r3752",
@@ -37527,7 +37561,8 @@
     "rank": 35,
     "award": "二等奖",
     "student_id": "s1680",
-    "name": "吴恩民"
+    "name": "吴恩民",
+    "contest_score": 115
   },
   {
     "id": "r3753",
@@ -37537,7 +37572,8 @@
     "rank": 36,
     "award": "二等奖",
     "student_id": "s1788",
-    "name": "俞景熙"
+    "name": "俞景熙",
+    "contest_score": 115
   },
   {
     "id": "r3754",
@@ -37547,7 +37583,8 @@
     "rank": 37,
     "award": "二等奖",
     "student_id": "s1337",
-    "name": "黄秋实"
+    "name": "黄秋实",
+    "contest_score": 112
   },
   {
     "id": "r3755",
@@ -37557,7 +37594,8 @@
     "rank": 38,
     "award": "二等奖",
     "student_id": "s2969",
-    "name": "王一人"
+    "name": "王一人",
+    "contest_score": 112
   },
   {
     "id": "r3756",
@@ -37567,7 +37605,8 @@
     "rank": 39,
     "award": "二等奖",
     "student_id": "s1414",
-    "name": "李博然"
+    "name": "李博然",
+    "contest_score": 110
   },
   {
     "id": "r3757",
@@ -37577,7 +37616,8 @@
     "rank": 40,
     "award": "二等奖",
     "student_id": "s975",
-    "name": "阮文涛"
+    "name": "阮文涛",
+    "contest_score": 110
   },
   {
     "id": "r3758",
@@ -37587,7 +37627,8 @@
     "rank": 41,
     "award": "二等奖",
     "student_id": "s2774",
-    "name": "杨子轩"
+    "name": "杨子轩",
+    "contest_score": 104
   },
   {
     "id": "r3759",
@@ -37597,7 +37638,8 @@
     "rank": 42,
     "award": "二等奖",
     "student_id": "s936",
-    "name": "张栎岩"
+    "name": "张栎岩",
+    "contest_score": 103
   },
   {
     "id": "r3760",
@@ -37607,7 +37649,8 @@
     "rank": 43,
     "award": "二等奖",
     "student_id": "s1727",
-    "name": "徐子恒"
+    "name": "徐子恒",
+    "contest_score": 100
   },
   {
     "id": "r3761",
@@ -37617,7 +37660,8 @@
     "rank": 44,
     "award": "二等奖",
     "student_id": "s2270",
-    "name": "赵奕帆"
+    "name": "赵奕帆",
+    "contest_score": 100
   },
   {
     "id": "r3762",
@@ -37627,7 +37671,8 @@
     "rank": 45,
     "award": "二等奖",
     "student_id": "s1801",
-    "name": "周郅明"
+    "name": "周郅明",
+    "contest_score": 100
   },
   {
     "id": "r3763",
@@ -37637,7 +37682,8 @@
     "rank": 46,
     "award": "二等奖",
     "student_id": "s2271",
-    "name": "郝印彬"
+    "name": "郝印彬",
+    "contest_score": 100
   },
   {
     "id": "r3764",
@@ -37647,7 +37693,8 @@
     "rank": 47,
     "award": "二等奖",
     "student_id": "s2272",
-    "name": "王嘉洋"
+    "name": "王嘉洋",
+    "contest_score": 100
   },
   {
     "id": "r3765",
@@ -37657,7 +37704,8 @@
     "rank": 48,
     "award": "二等奖",
     "student_id": "s956",
-    "name": "纪孝炎"
+    "name": "纪孝炎",
+    "contest_score": 100
   },
   {
     "id": "r3766",
@@ -37757,7 +37805,8 @@
     "rank": 49,
     "award": "三等奖",
     "student_id": "s1092",
-    "name": "林彦谦"
+    "name": "林彦谦",
+    "contest_score": 99
   },
   {
     "id": "r3776",
@@ -37767,7 +37816,8 @@
     "rank": 50,
     "award": "三等奖",
     "student_id": "s1473",
-    "name": "李奕晗"
+    "name": "李奕晗",
+    "contest_score": 98
   },
   {
     "id": "r3777",
@@ -37777,7 +37827,8 @@
     "rank": 51,
     "award": "三等奖",
     "student_id": "s3062",
-    "name": "杜承俊"
+    "name": "杜承俊",
+    "contest_score": 95
   },
   {
     "id": "r3778",
@@ -37787,7 +37838,8 @@
     "rank": 52,
     "award": "三等奖",
     "student_id": "s2823",
-    "name": "郝乐天"
+    "name": "郝乐天",
+    "contest_score": 95
   },
   {
     "id": "r3779",
@@ -37797,7 +37849,8 @@
     "rank": 53,
     "award": "三等奖",
     "student_id": "s2176",
-    "name": "吕牧原"
+    "name": "吕牧原",
+    "contest_score": 94
   },
   {
     "id": "r3780",
@@ -37807,7 +37860,8 @@
     "rank": 54,
     "award": "三等奖",
     "student_id": "s2273",
-    "name": "臧岳灿"
+    "name": "臧岳灿",
+    "contest_score": 90
   },
   {
     "id": "r3781",
@@ -37817,7 +37871,8 @@
     "rank": 55,
     "award": "三等奖",
     "student_id": "s1901",
-    "name": "陶宣霖"
+    "name": "陶宣霖",
+    "contest_score": 90
   },
   {
     "id": "r3782",
@@ -37827,7 +37882,8 @@
     "rank": 56,
     "award": "三等奖",
     "student_id": "s2256",
-    "name": "张晨旭"
+    "name": "张晨旭",
+    "contest_score": 90
   },
   {
     "id": "r3783",
@@ -37837,7 +37893,8 @@
     "rank": 57,
     "award": "三等奖",
     "student_id": "s2274",
-    "name": "李永钦"
+    "name": "李永钦",
+    "contest_score": 90
   },
   {
     "id": "r3784",
@@ -37847,7 +37904,8 @@
     "rank": 58,
     "award": "三等奖",
     "student_id": "s2275",
-    "name": "张如一"
+    "name": "张如一",
+    "contest_score": 90
   },
   {
     "id": "r3785",
@@ -37857,7 +37915,8 @@
     "rank": 59,
     "award": "三等奖",
     "student_id": "s1017",
-    "name": "范子赫"
+    "name": "范子赫",
+    "contest_score": 90
   },
   {
     "id": "r3786",
@@ -37867,7 +37926,8 @@
     "rank": 60,
     "award": "三等奖",
     "student_id": "s2806",
-    "name": "张济罡"
+    "name": "张济罡",
+    "contest_score": 90
   },
   {
     "id": "r3787",
@@ -37877,7 +37937,8 @@
     "rank": 61,
     "award": "三等奖",
     "student_id": "s2276",
-    "name": "徐鸿运"
+    "name": "徐鸿运",
+    "contest_score": 90
   },
   {
     "id": "r3788",
@@ -37887,7 +37948,8 @@
     "rank": 62,
     "award": "三等奖",
     "student_id": "s1341",
-    "name": "翟俊熙"
+    "name": "翟俊熙",
+    "contest_score": 90
   },
   {
     "id": "r3789",
@@ -37897,7 +37959,8 @@
     "rank": 63,
     "award": "三等奖",
     "student_id": "s1534",
-    "name": "孙伟淇"
+    "name": "孙伟淇",
+    "contest_score": 90
   },
   {
     "id": "r3790",
@@ -37907,7 +37970,8 @@
     "rank": 64,
     "award": "三等奖",
     "student_id": "s1124",
-    "name": "李雨航"
+    "name": "李雨航",
+    "contest_score": 90
   },
   {
     "id": "r3791",
@@ -37917,7 +37981,8 @@
     "rank": 65,
     "award": "三等奖",
     "student_id": "s1340",
-    "name": "汪羿帆"
+    "name": "汪羿帆",
+    "contest_score": 88
   },
   {
     "id": "r3792",
@@ -46355,7 +46420,8 @@
     "rank": 1,
     "award": "一等奖",
     "student_id": "s1678",
-    "name": "胡金梁"
+    "name": "胡金梁",
+    "contest_score": 243
   },
   {
     "id": "r4568",
@@ -46365,7 +46431,8 @@
     "rank": 2,
     "award": "一等奖",
     "student_id": "s2051",
-    "name": "李昊宇"
+    "name": "李昊宇",
+    "contest_score": 240
   },
   {
     "id": "r4569",
@@ -46375,7 +46442,8 @@
     "rank": 3,
     "award": "一等奖",
     "student_id": "s1414",
-    "name": "李博然"
+    "name": "李博然",
+    "contest_score": 236
   },
   {
     "id": "r4570",
@@ -46385,7 +46453,8 @@
     "rank": 4,
     "award": "一等奖",
     "student_id": "s1775",
-    "name": "司宇宸"
+    "name": "司宇宸",
+    "contest_score": 232
   },
   {
     "id": "r4571",
@@ -46395,7 +46464,8 @@
     "rank": 5,
     "award": "一等奖",
     "student_id": "s2969",
-    "name": "王一人"
+    "name": "王一人",
+    "contest_score": 228
   },
   {
     "id": "r4572",
@@ -46405,7 +46475,8 @@
     "rank": 6,
     "award": "一等奖",
     "student_id": "s2266",
-    "name": "邹孟桥"
+    "name": "邹孟桥",
+    "contest_score": 228
   },
   {
     "id": "r4573",
@@ -46415,7 +46486,8 @@
     "rank": 7,
     "award": "一等奖",
     "student_id": "s2048",
-    "name": "包涵宇"
+    "name": "包涵宇",
+    "contest_score": 224
   },
   {
     "id": "r4574",
@@ -46425,7 +46497,8 @@
     "rank": 8,
     "award": "一等奖",
     "student_id": "s1777",
-    "name": "丁奕宸"
+    "name": "丁奕宸",
+    "contest_score": 224
   },
   {
     "id": "r4575",
@@ -46435,7 +46508,8 @@
     "rank": 9,
     "award": "一等奖",
     "student_id": "s2053",
-    "name": "陈紫鹏"
+    "name": "陈紫鹏",
+    "contest_score": 220
   },
   {
     "id": "r4576",
@@ -46445,7 +46519,8 @@
     "rank": 10,
     "award": "一等奖",
     "student_id": "s1325",
-    "name": "却子诺"
+    "name": "却子诺",
+    "contest_score": 216
   },
   {
     "id": "r4577",
@@ -46455,7 +46530,8 @@
     "rank": 11,
     "award": "一等奖",
     "student_id": "s1892",
-    "name": "杨博戎"
+    "name": "杨博戎",
+    "contest_score": 216
   },
   {
     "id": "r4578",
@@ -46465,7 +46541,8 @@
     "rank": 12,
     "award": "一等奖",
     "student_id": "s2487",
-    "name": "余正源"
+    "name": "余正源",
+    "contest_score": 200
   },
   {
     "id": "r4579",
@@ -46475,7 +46552,8 @@
     "rank": 13,
     "award": "一等奖",
     "student_id": "s2119",
-    "name": "江萧桐"
+    "name": "江萧桐",
+    "contest_score": 180
   },
   {
     "id": "r4580",
@@ -46485,7 +46563,8 @@
     "rank": 14,
     "award": "一等奖",
     "student_id": "s1327",
-    "name": "陈星儒"
+    "name": "陈星儒",
+    "contest_score": 160
   },
   {
     "id": "r4581",
@@ -46495,7 +46574,8 @@
     "rank": 15,
     "award": "一等奖",
     "student_id": "s1713",
-    "name": "徐天昊"
+    "name": "徐天昊",
+    "contest_score": 148
   },
   {
     "id": "r4582",
@@ -46505,7 +46585,8 @@
     "rank": 16,
     "award": "二等奖",
     "student_id": "s3004",
-    "name": "司想"
+    "name": "司想",
+    "contest_score": 137
   },
   {
     "id": "r4583",
@@ -46515,7 +46596,8 @@
     "rank": 17,
     "award": "二等奖",
     "student_id": "s2488",
-    "name": "李子毅"
+    "name": "李子毅",
+    "contest_score": 135
   },
   {
     "id": "r4584",
@@ -46525,7 +46607,8 @@
     "rank": 18,
     "award": "二等奖",
     "student_id": "s2150",
-    "name": "曹宇凡"
+    "name": "曹宇凡",
+    "contest_score": 129
   },
   {
     "id": "r4585",
@@ -46535,7 +46618,8 @@
     "rank": 19,
     "award": "二等奖",
     "student_id": "s1727",
-    "name": "徐子恒"
+    "name": "徐子恒",
+    "contest_score": 125
   },
   {
     "id": "r4586",
@@ -46545,7 +46629,8 @@
     "rank": 20,
     "award": "二等奖",
     "student_id": "s1469",
-    "name": "包思远"
+    "name": "包思远",
+    "contest_score": 120
   },
   {
     "id": "r4587",
@@ -46555,7 +46640,8 @@
     "rank": 21,
     "award": "二等奖",
     "student_id": "s1728",
-    "name": "郑清毅"
+    "name": "郑清毅",
+    "contest_score": 115
   },
   {
     "id": "r4588",
@@ -46565,7 +46651,8 @@
     "rank": 22,
     "award": "二等奖",
     "student_id": "s1329",
-    "name": "吴昊天"
+    "name": "吴昊天",
+    "contest_score": 114
   },
   {
     "id": "r4589",
@@ -46575,7 +46662,8 @@
     "rank": 23,
     "award": "二等奖",
     "student_id": "s1756",
-    "name": "裴然"
+    "name": "裴然",
+    "contest_score": 110
   },
   {
     "id": "r4590",
@@ -46585,7 +46673,8 @@
     "rank": 24,
     "award": "二等奖",
     "student_id": "s2054",
-    "name": "郑泓毅"
+    "name": "郑泓毅",
+    "contest_score": 110
   },
   {
     "id": "r4591",
@@ -46595,7 +46684,8 @@
     "rank": 25,
     "award": "二等奖",
     "student_id": "s1820",
-    "name": "王梓睿"
+    "name": "王梓睿",
+    "contest_score": 108
   },
   {
     "id": "r4592",
@@ -46605,7 +46695,8 @@
     "rank": 26,
     "award": "二等奖",
     "student_id": "s1711",
-    "name": "方俊懿"
+    "name": "方俊懿",
+    "contest_score": 104
   },
   {
     "id": "r4593",
@@ -46615,7 +46706,8 @@
     "rank": 27,
     "award": "二等奖",
     "student_id": "s2143",
-    "name": "郭稷豪"
+    "name": "郭稷豪",
+    "contest_score": 104
   },
   {
     "id": "r4594",
@@ -46625,7 +46717,8 @@
     "rank": 28,
     "award": "二等奖",
     "student_id": "s2152",
-    "name": "薛乘志"
+    "name": "薛乘志",
+    "contest_score": 104
   },
   {
     "id": "r4595",
@@ -46635,7 +46728,8 @@
     "rank": 29,
     "award": "二等奖",
     "student_id": "s2489",
-    "name": "李若兮"
+    "name": "李若兮",
+    "contest_score": 100
   },
   {
     "id": "r4596",
@@ -46645,7 +46739,8 @@
     "rank": 30,
     "award": "二等奖",
     "student_id": "s1681",
-    "name": "刘英杰"
+    "name": "刘英杰",
+    "contest_score": 100
   },
   {
     "id": "r4597",
@@ -46655,7 +46750,8 @@
     "rank": 31,
     "award": "二等奖",
     "student_id": "s2126",
-    "name": "缪昊展"
+    "name": "缪昊展",
+    "contest_score": 100
   },
   {
     "id": "r4598",
@@ -46665,7 +46761,8 @@
     "rank": 32,
     "award": "二等奖",
     "student_id": "s1515",
-    "name": "宋文博"
+    "name": "宋文博",
+    "contest_score": 100
   },
   {
     "id": "r4599",
@@ -46675,7 +46772,8 @@
     "rank": 33,
     "award": "二等奖",
     "student_id": "s1891",
-    "name": "项良宇"
+    "name": "项良宇",
+    "contest_score": 100
   },
   {
     "id": "r4600",
@@ -46685,7 +46783,8 @@
     "rank": 34,
     "award": "二等奖",
     "student_id": "s2098",
-    "name": "占云山"
+    "name": "占云山",
+    "contest_score": 100
   },
   {
     "id": "r4601",
@@ -46695,7 +46794,8 @@
     "rank": 35,
     "award": "二等奖",
     "student_id": "s2131",
-    "name": "孙锦宸"
+    "name": "孙锦宸",
+    "contest_score": 95
   },
   {
     "id": "r4602",
@@ -46705,7 +46805,8 @@
     "rank": 36,
     "award": "二等奖",
     "student_id": "s2232",
-    "name": "吴庞茂旭"
+    "name": "吴庞茂旭",
+    "contest_score": 90
   },
   {
     "id": "r4603",
@@ -46715,7 +46816,8 @@
     "rank": 37,
     "award": "二等奖",
     "student_id": "s1887",
-    "name": "薛炅克"
+    "name": "薛炅克",
+    "contest_score": 80
   },
   {
     "id": "r4604",
@@ -46725,7 +46827,8 @@
     "rank": 38,
     "award": "二等奖",
     "student_id": "s1833",
-    "name": "钱春明"
+    "name": "钱春明",
+    "contest_score": 78
   },
   {
     "id": "r4605",
@@ -46735,7 +46838,8 @@
     "rank": 39,
     "award": "二等奖",
     "student_id": "s2490",
-    "name": "钱紫菁"
+    "name": "钱紫菁",
+    "contest_score": 75
   },
   {
     "id": "r4606",
@@ -46745,7 +46849,8 @@
     "rank": 40,
     "award": "二等奖",
     "student_id": "s2491",
-    "name": "沈毅然"
+    "name": "沈毅然",
+    "contest_score": 75
   },
   {
     "id": "r4607",
@@ -46755,7 +46860,8 @@
     "rank": 41,
     "award": "二等奖",
     "student_id": "s2149",
-    "name": "陈振轩"
+    "name": "陈振轩",
+    "contest_score": 72
   },
   {
     "id": "r4608",
@@ -46765,7 +46871,8 @@
     "rank": 42,
     "award": "二等奖",
     "student_id": "s2065",
-    "name": "陈子谦"
+    "name": "陈子谦",
+    "contest_score": 70
   },
   {
     "id": "r4609",
@@ -46775,7 +46882,8 @@
     "rank": 43,
     "award": "二等奖",
     "student_id": "s2492",
-    "name": "黄诗喆"
+    "name": "黄诗喆",
+    "contest_score": 70
   },
   {
     "id": "r4610",
@@ -46785,7 +46893,8 @@
     "rank": 44,
     "award": "二等奖",
     "student_id": "s2829",
-    "name": "吕宣博"
+    "name": "吕宣博",
+    "contest_score": 70
   },
   {
     "id": "r4611",
@@ -46795,7 +46904,8 @@
     "rank": 45,
     "award": "三等奖",
     "student_id": "s1360",
-    "name": "胡志刚"
+    "name": "胡志刚",
+    "contest_score": 69
   },
   {
     "id": "r4612",
@@ -46805,7 +46915,8 @@
     "rank": 46,
     "award": "三等奖",
     "student_id": "s2176",
-    "name": "吕牧原"
+    "name": "吕牧原",
+    "contest_score": 69
   },
   {
     "id": "r4613",
@@ -46815,7 +46926,8 @@
     "rank": 47,
     "award": "三等奖",
     "student_id": "s2159",
-    "name": "侯思博"
+    "name": "侯思博",
+    "contest_score": 65
   },
   {
     "id": "r4614",
@@ -46825,7 +46937,8 @@
     "rank": 48,
     "award": "三等奖",
     "student_id": "s2493",
-    "name": "陈一鸣"
+    "name": "陈一鸣",
+    "contest_score": 60
   },
   {
     "id": "r4615",
@@ -46835,7 +46948,8 @@
     "rank": 49,
     "award": "三等奖",
     "student_id": "s3062",
-    "name": "杜承俊"
+    "name": "杜承俊",
+    "contest_score": 60
   },
   {
     "id": "r4616",
@@ -46845,7 +46959,8 @@
     "rank": 50,
     "award": "三等奖",
     "student_id": "s2170",
-    "name": "沙宸安"
+    "name": "沙宸安",
+    "contest_score": 60
   },
   {
     "id": "r4617",
@@ -46855,7 +46970,8 @@
     "rank": 51,
     "award": "三等奖",
     "student_id": "s2494",
-    "name": "郑金顺"
+    "name": "郑金顺",
+    "contest_score": 60
   },
   {
     "id": "r4618",
@@ -46865,7 +46981,8 @@
     "rank": 52,
     "award": "三等奖",
     "student_id": "s1430",
-    "name": "钟海智"
+    "name": "钟海智",
+    "contest_score": 60
   },
   {
     "id": "r4619",
@@ -46875,7 +46992,8 @@
     "rank": 53,
     "award": "三等奖",
     "student_id": "s1679",
-    "name": "程梓函"
+    "name": "程梓函",
+    "contest_score": 59
   },
   {
     "id": "r4620",
@@ -46885,7 +47003,8 @@
     "rank": 54,
     "award": "三等奖",
     "student_id": "s1717",
-    "name": "谢奥同"
+    "name": "谢奥同",
+    "contest_score": 50
   },
   {
     "id": "r4621",
@@ -46895,7 +47014,8 @@
     "rank": 55,
     "award": "三等奖",
     "student_id": "s2495",
-    "name": "张佑宸"
+    "name": "张佑宸",
+    "contest_score": 50
   },
   {
     "id": "r4622",
@@ -46905,7 +47025,8 @@
     "rank": 56,
     "award": "三等奖",
     "student_id": "s2496",
-    "name": "赵子轩"
+    "name": "赵子轩",
+    "contest_score": 50
   },
   {
     "id": "r4623",
@@ -46915,7 +47036,8 @@
     "rank": 57,
     "award": "三等奖",
     "student_id": "s1883",
-    "name": "陶张瑞泽"
+    "name": "陶张瑞泽",
+    "contest_score": 49
   },
   {
     "id": "r4624",
@@ -46925,7 +47047,8 @@
     "rank": 58,
     "award": "三等奖",
     "student_id": "s1470",
-    "name": "吴穆炎"
+    "name": "吴穆炎",
+    "contest_score": 48
   },
   {
     "id": "r4625",
@@ -46935,7 +47058,8 @@
     "rank": 59,
     "award": "三等奖",
     "student_id": "s2045",
-    "name": "陈栗瑶"
+    "name": "陈栗瑶",
+    "contest_score": 45
   },
   {
     "id": "r4626",
@@ -46945,7 +47069,8 @@
     "rank": 60,
     "award": "三等奖",
     "student_id": "s1697",
-    "name": "董子墨"
+    "name": "董子墨",
+    "contest_score": 45
   },
   {
     "id": "r4627",
@@ -46955,7 +47080,8 @@
     "rank": 61,
     "award": "三等奖",
     "student_id": "s2203",
-    "name": "刘家航"
+    "name": "刘家航",
+    "contest_score": 45
   },
   {
     "id": "r4628",
@@ -46965,7 +47091,8 @@
     "rank": 62,
     "award": "三等奖",
     "student_id": "s2156",
-    "name": "刘宇浩"
+    "name": "刘宇浩",
+    "contest_score": 45
   },
   {
     "id": "r4629",
@@ -46975,7 +47102,8 @@
     "rank": 63,
     "award": "三等奖",
     "student_id": "s1341",
-    "name": "翟俊熙"
+    "name": "翟俊熙",
+    "contest_score": 44
   },
   {
     "id": "r4630",
@@ -46985,7 +47113,8 @@
     "rank": 64,
     "award": "三等奖",
     "student_id": "s2179",
-    "name": "鲍凯翔"
+    "name": "鲍凯翔",
+    "contest_score": 40
   },
   {
     "id": "r4631",
@@ -46995,7 +47124,8 @@
     "rank": 65,
     "award": "三等奖",
     "student_id": "s2146",
-    "name": "李福瑞"
+    "name": "李福瑞",
+    "contest_score": 40
   },
   {
     "id": "r4632",
@@ -47005,7 +47135,8 @@
     "rank": 66,
     "award": "三等奖",
     "student_id": "s1394",
-    "name": "刘云翼"
+    "name": "刘云翼",
+    "contest_score": 40
   },
   {
     "id": "r4633",
@@ -47015,7 +47146,8 @@
     "rank": 67,
     "award": "三等奖",
     "student_id": "s2497",
-    "name": "吴子谦"
+    "name": "吴子谦",
+    "contest_score": 40
   },
   {
     "id": "r4634",
@@ -47025,7 +47157,8 @@
     "rank": 68,
     "award": "三等奖",
     "student_id": "s2498",
-    "name": "叶俊熙"
+    "name": "叶俊熙",
+    "contest_score": 40
   },
   {
     "id": "r4635",
@@ -47035,7 +47168,8 @@
     "rank": 69,
     "award": "三等奖",
     "student_id": "s2959",
-    "name": "张弛"
+    "name": "张弛",
+    "contest_score": 40
   },
   {
     "id": "r4636",
@@ -56703,7 +56837,8 @@
     "rank": 1,
     "award": "一等奖",
     "student_id": "s2037",
-    "name": "孙志浩"
+    "name": "孙志浩",
+    "contest_score": 352
   },
   {
     "id": "r5520",
@@ -56713,7 +56848,8 @@
     "rank": 2,
     "award": "一等奖",
     "student_id": "s2032",
-    "name": "徐勤"
+    "name": "徐勤",
+    "contest_score": 335
   },
   {
     "id": "r5521",
@@ -56723,7 +56859,8 @@
     "rank": 3,
     "award": "一等奖",
     "student_id": "s2036",
-    "name": "尹思源"
+    "name": "尹思源",
+    "contest_score": 291
   },
   {
     "id": "r5522",
@@ -56733,7 +56870,8 @@
     "rank": 4,
     "award": "一等奖",
     "student_id": "s2061",
-    "name": "李响"
+    "name": "李响",
+    "contest_score": 279
   },
   {
     "id": "r5523",
@@ -56743,7 +56881,8 @@
     "rank": 5,
     "award": "一等奖",
     "student_id": "s2034",
-    "name": "程春皓"
+    "name": "程春皓",
+    "contest_score": 242
   },
   {
     "id": "r5524",
@@ -56753,7 +56892,8 @@
     "rank": 6,
     "award": "一等奖",
     "student_id": "s2644",
-    "name": "杨鑫"
+    "name": "杨鑫",
+    "contest_score": 240
   },
   {
     "id": "r5525",
@@ -56763,7 +56903,8 @@
     "rank": 7,
     "award": "一等奖",
     "student_id": "s2645",
-    "name": "王景璁"
+    "name": "王景璁",
+    "contest_score": 236
   },
   {
     "id": "r5526",
@@ -56773,7 +56914,8 @@
     "rank": 8,
     "award": "一等奖",
     "student_id": "s2152",
-    "name": "薛乘志"
+    "name": "薛乘志",
+    "contest_score": 236
   },
   {
     "id": "r5527",
@@ -56783,7 +56925,8 @@
     "rank": 9,
     "award": "一等奖",
     "student_id": "s2051",
-    "name": "李昊宇"
+    "name": "李昊宇",
+    "contest_score": 229
   },
   {
     "id": "r5528",
@@ -56793,7 +56936,8 @@
     "rank": 10,
     "award": "一等奖",
     "student_id": "s2212",
-    "name": "吴瑞阳"
+    "name": "吴瑞阳",
+    "contest_score": 229
   },
   {
     "id": "r5529",
@@ -56803,7 +56947,8 @@
     "rank": 11,
     "award": "一等奖",
     "student_id": "s2118",
-    "name": "陈博文"
+    "name": "陈博文",
+    "contest_score": 205
   },
   {
     "id": "r5530",
@@ -56813,7 +56958,8 @@
     "rank": 12,
     "award": "一等奖",
     "student_id": "s2132",
-    "name": "张正一"
+    "name": "张正一",
+    "contest_score": 205
   },
   {
     "id": "r5531",
@@ -56823,7 +56969,8 @@
     "rank": 13,
     "award": "一等奖",
     "student_id": "s2033",
-    "name": "林绍棠"
+    "name": "林绍棠",
+    "contest_score": 201
   },
   {
     "id": "r5532",
@@ -56833,7 +56980,8 @@
     "rank": 14,
     "award": "一等奖",
     "student_id": "s1777",
-    "name": "丁奕宸"
+    "name": "丁奕宸",
+    "contest_score": 200
   },
   {
     "id": "r5533",
@@ -56843,7 +56991,8 @@
     "rank": 15,
     "award": "一等奖",
     "student_id": "s1892",
-    "name": "杨博戎"
+    "name": "杨博戎",
+    "contest_score": 200
   },
   {
     "id": "r5534",
@@ -56853,7 +57002,8 @@
     "rank": 16,
     "award": "一等奖",
     "student_id": "s1775",
-    "name": "司宇宸"
+    "name": "司宇宸",
+    "contest_score": 176
   },
   {
     "id": "r5535",
@@ -56863,7 +57013,8 @@
     "rank": 17,
     "award": "一等奖",
     "student_id": "s2646",
-    "name": "安云川"
+    "name": "安云川",
+    "contest_score": 163
   },
   {
     "id": "r5536",
@@ -56873,7 +57024,8 @@
     "rank": 18,
     "award": "一等奖",
     "student_id": "s2091",
-    "name": "丁浩然"
+    "name": "丁浩然",
+    "contest_score": 161
   },
   {
     "id": "r5537",
@@ -56883,7 +57035,8 @@
     "rank": 19,
     "award": "一等奖",
     "student_id": "s2042",
-    "name": "陈睿羽"
+    "name": "陈睿羽",
+    "contest_score": 160
   },
   {
     "id": "r5538",
@@ -56893,7 +57046,8 @@
     "rank": 20,
     "award": "一等奖",
     "student_id": "s2046",
-    "name": "王之姚"
+    "name": "王之姚",
+    "contest_score": 158
   },
   {
     "id": "r5539",
@@ -56903,7 +57057,8 @@
     "rank": 21,
     "award": "一等奖",
     "student_id": "s2237",
-    "name": "黄子扬"
+    "name": "黄子扬",
+    "contest_score": 153
   },
   {
     "id": "r5540",
@@ -56913,7 +57068,8 @@
     "rank": 22,
     "award": "二等奖",
     "student_id": "s2492",
-    "name": "黄诗喆"
+    "name": "黄诗喆",
+    "contest_score": 145
   },
   {
     "id": "r5541",
@@ -56923,7 +57079,8 @@
     "rank": 23,
     "award": "二等奖",
     "student_id": "s1864",
-    "name": "李子旭"
+    "name": "李子旭",
+    "contest_score": 145
   },
   {
     "id": "r5542",
@@ -56933,7 +57090,8 @@
     "rank": 24,
     "award": "二等奖",
     "student_id": "s2170",
-    "name": "沙宸安"
+    "name": "沙宸安",
+    "contest_score": 143
   },
   {
     "id": "r5543",
@@ -56943,7 +57101,8 @@
     "rank": 25,
     "award": "二等奖",
     "student_id": "s2647",
-    "name": "吴文皓"
+    "name": "吴文皓",
+    "contest_score": 140
   },
   {
     "id": "r5544",
@@ -56953,7 +57112,8 @@
     "rank": 26,
     "award": "二等奖",
     "student_id": "s2648",
-    "name": "张世逸"
+    "name": "张世逸",
+    "contest_score": 140
   },
   {
     "id": "r5545",
@@ -56963,7 +57123,8 @@
     "rank": 27,
     "award": "二等奖",
     "student_id": "s2126",
-    "name": "缪昊展"
+    "name": "缪昊展",
+    "contest_score": 136
   },
   {
     "id": "r5546",
@@ -56973,7 +57134,8 @@
     "rank": 28,
     "award": "二等奖",
     "student_id": "s2179",
-    "name": "鲍凯翔"
+    "name": "鲍凯翔",
+    "contest_score": 130
   },
   {
     "id": "r5547",
@@ -56983,7 +57145,8 @@
     "rank": 29,
     "award": "二等奖",
     "student_id": "s2502",
-    "name": "陈昊"
+    "name": "陈昊",
+    "contest_score": 130
   },
   {
     "id": "r5548",
@@ -56993,7 +57156,8 @@
     "rank": 30,
     "award": "二等奖",
     "student_id": "s2067",
-    "name": "黄逸轩"
+    "name": "黄逸轩",
+    "contest_score": 130
   },
   {
     "id": "r5549",
@@ -57003,7 +57167,8 @@
     "rank": 31,
     "award": "二等奖",
     "student_id": "s2174",
-    "name": "李泽远"
+    "name": "李泽远",
+    "contest_score": 130
   },
   {
     "id": "r5550",
@@ -57013,7 +57178,8 @@
     "rank": 32,
     "award": "二等奖",
     "student_id": "s2491",
-    "name": "沈毅然"
+    "name": "沈毅然",
+    "contest_score": 130
   },
   {
     "id": "r5551",
@@ -57023,7 +57189,8 @@
     "rank": 33,
     "award": "二等奖",
     "student_id": "s2649",
-    "name": "郑楚俊"
+    "name": "郑楚俊",
+    "contest_score": 130
   },
   {
     "id": "r5552",
@@ -57033,7 +57200,8 @@
     "rank": 34,
     "award": "二等奖",
     "student_id": "s2143",
-    "name": "郭稷豪"
+    "name": "郭稷豪",
+    "contest_score": 128
   },
   {
     "id": "r5553",
@@ -57043,7 +57211,8 @@
     "rank": 35,
     "award": "二等奖",
     "student_id": "s2199",
-    "name": "宫梓涵"
+    "name": "宫梓涵",
+    "contest_score": 125
   },
   {
     "id": "r5554",
@@ -57053,7 +57222,8 @@
     "rank": 36,
     "award": "二等奖",
     "student_id": "s2073",
-    "name": "谭紫文"
+    "name": "谭紫文",
+    "contest_score": 125
   },
   {
     "id": "r5555",
@@ -57063,7 +57233,8 @@
     "rank": 37,
     "award": "二等奖",
     "student_id": "s1688",
-    "name": "徐欣照"
+    "name": "徐欣照",
+    "contest_score": 125
   },
   {
     "id": "r5556",
@@ -57073,7 +57244,8 @@
     "rank": 38,
     "award": "二等奖",
     "student_id": "s2045",
-    "name": "陈栗瑶"
+    "name": "陈栗瑶",
+    "contest_score": 120
   },
   {
     "id": "r5557",
@@ -57083,7 +57255,8 @@
     "rank": 39,
     "award": "二等奖",
     "student_id": "s2839",
-    "name": "陈曦"
+    "name": "陈曦",
+    "contest_score": 120
   },
   {
     "id": "r5558",
@@ -57093,7 +57266,8 @@
     "rank": 40,
     "award": "二等奖",
     "student_id": "s2049",
-    "name": "胡光耀"
+    "name": "胡光耀",
+    "contest_score": 120
   },
   {
     "id": "r5559",
@@ -57103,7 +57277,8 @@
     "rank": 41,
     "award": "二等奖",
     "student_id": "s1681",
-    "name": "刘英杰"
+    "name": "刘英杰",
+    "contest_score": 120
   },
   {
     "id": "r5560",
@@ -57113,7 +57288,8 @@
     "rank": 42,
     "award": "二等奖",
     "student_id": "s2156",
-    "name": "刘宇浩"
+    "name": "刘宇浩",
+    "contest_score": 120
   },
   {
     "id": "r5561",
@@ -57123,7 +57299,8 @@
     "rank": 43,
     "award": "二等奖",
     "student_id": "s2500",
-    "name": "鲁天一"
+    "name": "鲁天一",
+    "contest_score": 120
   },
   {
     "id": "r5562",
@@ -57133,7 +57310,8 @@
     "rank": 44,
     "award": "二等奖",
     "student_id": "s2117",
-    "name": "帅兆楷"
+    "name": "帅兆楷",
+    "contest_score": 120
   },
   {
     "id": "r5563",
@@ -57143,7 +57321,8 @@
     "rank": 45,
     "award": "二等奖",
     "student_id": "s2184",
-    "name": "王博闻"
+    "name": "王博闻",
+    "contest_score": 120
   },
   {
     "id": "r5564",
@@ -57153,7 +57332,8 @@
     "rank": 46,
     "award": "二等奖",
     "student_id": "s1717",
-    "name": "谢奥同"
+    "name": "谢奥同",
+    "contest_score": 120
   },
   {
     "id": "r5565",
@@ -57163,7 +57343,8 @@
     "rank": 47,
     "award": "二等奖",
     "student_id": "s2055",
-    "name": "赵天屹"
+    "name": "赵天屹",
+    "contest_score": 120
   },
   {
     "id": "r5566",
@@ -57173,7 +57354,8 @@
     "rank": 48,
     "award": "二等奖",
     "student_id": "s2105",
-    "name": "郑建瑞"
+    "name": "郑建瑞",
+    "contest_score": 120
   },
   {
     "id": "r5567",
@@ -57183,7 +57365,8 @@
     "rank": 49,
     "award": "二等奖",
     "student_id": "s2159",
-    "name": "侯思博"
+    "name": "侯思博",
+    "contest_score": 118
   },
   {
     "id": "r5568",
@@ -57193,7 +57376,8 @@
     "rank": 50,
     "award": "二等奖",
     "student_id": "s2119",
-    "name": "江萧桐"
+    "name": "江萧桐",
+    "contest_score": 118
   },
   {
     "id": "r5569",
@@ -57203,7 +57387,8 @@
     "rank": 51,
     "award": "二等奖",
     "student_id": "s1739",
-    "name": "郭小刚"
+    "name": "郭小刚",
+    "contest_score": 110
   },
   {
     "id": "r5570",
@@ -57213,7 +57398,8 @@
     "rank": 52,
     "award": "二等奖",
     "student_id": "s2650",
-    "name": "李恩泽"
+    "name": "李恩泽",
+    "contest_score": 110
   },
   {
     "id": "r5571",
@@ -57223,7 +57409,8 @@
     "rank": 53,
     "award": "二等奖",
     "student_id": "s2651",
-    "name": "王朝功"
+    "name": "王朝功",
+    "contest_score": 110
   },
   {
     "id": "r5572",
@@ -57233,7 +57420,8 @@
     "rank": 54,
     "award": "二等奖",
     "student_id": "s1820",
-    "name": "王梓睿"
+    "name": "王梓睿",
+    "contest_score": 110
   },
   {
     "id": "r5573",
@@ -57243,7 +57431,8 @@
     "rank": 55,
     "award": "二等奖",
     "student_id": "s2652",
-    "name": "周祺安"
+    "name": "周祺安",
+    "contest_score": 110
   },
   {
     "id": "r5574",
@@ -57253,7 +57442,8 @@
     "rank": 56,
     "award": "二等奖",
     "student_id": "s2653",
-    "name": "傅业铭"
+    "name": "傅业铭",
+    "contest_score": 108
   },
   {
     "id": "r5575",
@@ -57263,7 +57453,8 @@
     "rank": 57,
     "award": "二等奖",
     "student_id": "s2654",
-    "name": "窦天祺"
+    "name": "窦天祺",
+    "contest_score": 105
   },
   {
     "id": "r5576",
@@ -57273,7 +57464,8 @@
     "rank": 58,
     "award": "二等奖",
     "student_id": "s2655",
-    "name": "肖永恒"
+    "name": "肖永恒",
+    "contest_score": 105
   },
   {
     "id": "r5577",
@@ -57283,7 +57475,8 @@
     "rank": 59,
     "award": "二等奖",
     "student_id": "s688",
-    "name": "陈昊轩"
+    "name": "陈昊轩",
+    "contest_score": 100
   },
   {
     "id": "r5578",
@@ -57293,7 +57486,8 @@
     "rank": 60,
     "award": "二等奖",
     "student_id": "s2656",
-    "name": "陈李丰源"
+    "name": "陈李丰源",
+    "contest_score": 100
   },
   {
     "id": "r5579",
@@ -57303,7 +57497,8 @@
     "rank": 61,
     "award": "二等奖",
     "student_id": "s2493",
-    "name": "陈一鸣"
+    "name": "陈一鸣",
+    "contest_score": 100
   },
   {
     "id": "r5580",
@@ -57313,7 +57508,8 @@
     "rank": 62,
     "award": "二等奖",
     "student_id": "s2137",
-    "name": "陈一诺"
+    "name": "陈一诺",
+    "contest_score": 100
   },
   {
     "id": "r5581",
@@ -57323,7 +57519,8 @@
     "rank": 63,
     "award": "二等奖",
     "student_id": "s2230",
-    "name": "高吴天"
+    "name": "高吴天",
+    "contest_score": 100
   },
   {
     "id": "r5582",
@@ -57333,7 +57530,8 @@
     "rank": 64,
     "award": "二等奖",
     "student_id": "s2116",
-    "name": "葛靖萱"
+    "name": "葛靖萱",
+    "contest_score": 100
   },
   {
     "id": "r5583",
@@ -57343,7 +57541,8 @@
     "rank": 65,
     "award": "二等奖",
     "student_id": "s2507",
-    "name": "江鹏"
+    "name": "江鹏",
+    "contest_score": 100
   },
   {
     "id": "r5584",
@@ -57353,7 +57552,8 @@
     "rank": 66,
     "award": "二等奖",
     "student_id": "s2188",
-    "name": "焦扬"
+    "name": "焦扬",
+    "contest_score": 100
   },
   {
     "id": "r5585",
@@ -57363,7 +57563,8 @@
     "rank": 67,
     "award": "二等奖",
     "student_id": "s2657",
-    "name": "刘嘉傲"
+    "name": "刘嘉傲",
+    "contest_score": 100
   },
   {
     "id": "r5586",
@@ -57373,7 +57574,8 @@
     "rank": 68,
     "award": "二等奖",
     "student_id": "s1761",
-    "name": "刘乐宸"
+    "name": "刘乐宸",
+    "contest_score": 100
   },
   {
     "id": "r5587",
@@ -57383,7 +57585,8 @@
     "rank": 69,
     "award": "二等奖",
     "student_id": "s1756",
-    "name": "裴然"
+    "name": "裴然",
+    "contest_score": 100
   },
   {
     "id": "r5588",
@@ -57393,7 +57596,8 @@
     "rank": 70,
     "award": "二等奖",
     "student_id": "s2658",
-    "name": "孙艺芳"
+    "name": "孙艺芳",
+    "contest_score": 100
   },
   {
     "id": "r5589",
@@ -57403,7 +57607,8 @@
     "rank": 71,
     "award": "二等奖",
     "student_id": "s2659",
-    "name": "王清志"
+    "name": "王清志",
+    "contest_score": 100
   },
   {
     "id": "r5590",
@@ -57413,7 +57618,8 @@
     "rank": 72,
     "award": "二等奖",
     "student_id": "s2660",
-    "name": "王政杰"
+    "name": "王政杰",
+    "contest_score": 100
   },
   {
     "id": "r5591",
@@ -57423,7 +57629,8 @@
     "rank": 73,
     "award": "二等奖",
     "student_id": "s2661",
-    "name": "于泽辰"
+    "name": "于泽辰",
+    "contest_score": 100
   },
   {
     "id": "r5592",
@@ -57433,7 +57640,8 @@
     "rank": 74,
     "award": "二等奖",
     "student_id": "s1728",
-    "name": "郑清毅"
+    "name": "郑清毅",
+    "contest_score": 100
   },
   {
     "id": "r5593",
